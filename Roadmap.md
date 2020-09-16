@@ -8,7 +8,7 @@ The target for completion is 11/1/2020.
 
 We must:
 
-[ ] add pipelines example(s)
-[ ] add automl (thin client) example(s)
-[ ] add dataset example(s) 
-[ ] change CI/AML Notebooks samples experience 
+- [ ] add pipelines example(s)
+- [ ] add automl (thin client) example(s)
+- [ ] add dataset example(s) 
+- [ ] change CI/AML Notebooks samples experience 
