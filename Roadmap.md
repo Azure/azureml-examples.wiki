@@ -12,3 +12,4 @@ We must:
 - [ ] add automl (thin client) example(s)
 - [ ] add dataset example(s) 
 - [ ] change CI/AML Notebooks samples experience 
+- [ ] update docs.microsoft.com
