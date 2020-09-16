@@ -1,0 +1,14 @@
+# Roadmap
+
+AML is targeting officially replacing [Azure/MachineLearningNotebooks](https://github.com/Azure/MachineLearningNotebooks) with this and other AML-sponsored example repositories. 
+
+The target for completion is 11/1/2020. 
+
+## Checklist 
+
+We must:
+
+[ ] add pipelines example(s)
+[ ] add automl (thin client) example(s)
+[ ] add dataset example(s) 
+[ ] change CI/AML Notebooks samples experience 
