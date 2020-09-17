@@ -14,4 +14,5 @@ We must:
 - [ ] add dataset example(s) 
 - [ ] change CI/AML Notebooks samples experience 
   - including moving Azure ML Samples tab in Jupyter/Lab
+  - including Samples experience in studio UI 
 - [ ] update docs.microsoft.com
