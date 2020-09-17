@@ -13,4 +13,5 @@ We must:
 - [ ] add automl (thin client) example(s)
 - [ ] add dataset example(s) 
 - [ ] change CI/AML Notebooks samples experience 
+  - including moving Azure ML Samples tab in Jupyter/Lab
 - [ ] update docs.microsoft.com
