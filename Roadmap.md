@@ -8,6 +8,7 @@ The target for completion is 11/1/2020.
 
 We must:
 
+- [ ] add distributed training examples
 - [ ] add pipelines example(s)
 - [ ] add automl (thin client) example(s)
 - [ ] add dataset example(s) 
