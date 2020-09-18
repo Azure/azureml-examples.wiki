@@ -15,5 +15,5 @@ We must:
 - [ ] change CI/AML Notebooks samples experience 
   - including moving Azure ML Samples tab in Jupyter/Lab
   - including Samples experience in studio UI 
-- [ ] testing strategy for AzureMLCli (including AutoML)
+- [ ] release gate strategy for AzureMLCli (including AutoML)
 - [ ] update docs.microsoft.com
